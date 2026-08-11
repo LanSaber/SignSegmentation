@@ -1,0 +1,769 @@
+{
+  "total_sentences": 30,
+  "source": "20 (seed=42) + 10 (seed=43) from the 63 fully-matched How2Sign sentences",
+  "originals_missing": [],
+  "sentences": [
+    {
+      "sentence_name": "-9nBmSvp2Co_2-8-rgb_front",
+      "sentence": "And you can pop it in the freezer if you need to, that's okay too.",
+      "asl_glosses": [
+        "FREEZER",
+        "NEED",
+        "POP_IT_IN"
+      ],
+      "asl_glosses_str": "FREEZER NEED POP_IT_IN",
+      "num_glosses": 3,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_FREEZER.mp4",
+        "01_NEED.mp4",
+        "02_POP_IT_IN.mp4"
+      ]
+    },
+    {
+      "sentence_name": "-Bo59KWo7vc_7-8-rgb_front",
+      "sentence": "Be confident about your goals and state specifically how you plan to reach those goals.",
+      "asl_glosses": [
+        "SPECIFICALLY",
+        "GOAL",
+        "GOAL",
+        "PLAN",
+        "REACH",
+        "CONFIDENT",
+        "STATE",
+        "HOW"
+      ],
+      "asl_glosses_str": "SPECIFICALLY GOAL GOAL PLAN REACH CONFIDENT STATE HOW",
+      "num_glosses": 8,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_SPECIFICALLY.mp4",
+        "01_GOAL.mp4",
+        "02_GOAL.mp4",
+        "03_PLAN.mp4",
+        "04_REACH.mp4",
+        "05_CONFIDENT.mp4",
+        "06_STATE.mp4",
+        "07_HOW.mp4"
+      ]
+    },
+    {
+      "sentence_name": "-cSzPRipb94_12-5-rgb_front",
+      "sentence": "Other techniques might be stemming out to use another wall for balance for your leg.",
+      "asl_glosses": [
+        "WALL",
+        "BALANCE",
+        "LEG",
+        "TECHNIQUES",
+        "STEM",
+        "USE",
+        "OTHER",
+        "OUT",
+        "ANOTHER"
+      ],
+      "asl_glosses_str": "WALL BALANCE LEG TECHNIQUES STEM USE OTHER OUT ANOTHER",
+      "num_glosses": 9,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_WALL.mp4",
+        "01_BALANCE.mp4",
+        "02_LEG.mp4",
+        "03_TECHNIQUES.mp4",
+        "04_STEM.mp4",
+        "05_USE.mp4",
+        "06_OTHER.mp4",
+        "07_OUT.mp4",
+        "08_ANOTHER.mp4"
+      ]
+    },
+    {
+      "sentence_name": "-eP-kUd9hD8_2-5-rgb_front",
+      "sentence": "So what you have is this creates this flow of electrons through this wire coils.",
+      "asl_glosses": [
+        "FLOW",
+        "ELECTRON",
+        "COIL",
+        "CREATE",
+        "WIRE",
+        "WHAT"
+      ],
+      "asl_glosses_str": "FLOW ELECTRON COIL CREATE WIRE WHAT",
+      "num_glosses": 6,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_FLOW.mp4",
+        "01_ELECTRON.mp4",
+        "02_COIL.mp4",
+        "03_CREATE.mp4",
+        "04_WIRE.mp4",
+        "05_WHAT.mp4"
+      ]
+    },
+    {
+      "sentence_name": "-fPRgGA3QYY_17-5-rgb_front",
+      "sentence": "With your left hand or your non-dominant hand, you're going to have your fingers curved.",
+      "asl_glosses": [
+        "HAND",
+        "LEFT",
+        "NON-COMPLIANCE",
+        "HAND",
+        "FINGERS",
+        "GOING",
+        "CURVE",
+        "YOU_ARE"
+      ],
+      "asl_glosses_str": "HAND LEFT NON-COMPLIANCE HAND FINGERS GOING CURVE YOU_ARE",
+      "num_glosses": 8,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_HAND.mp4",
+        "01_LEFT.mp4",
+        "02_NON-COMPLIANCE.mp4",
+        "03_HAND.mp4",
+        "04_FINGERS.mp4",
+        "05_GOING.mp4",
+        "06_CURVE.mp4",
+        "07_YOU_ARE.mp4"
+      ]
+    },
+    {
+      "sentence_name": "005j20-PoLw_3-5-rgb_front",
+      "sentence": "bring it up about right there; let me grab some more clay from the bottom.",
+      "asl_glosses": [
+        "RIGHT",
+        "BRING_IT",
+        "CLAY",
+        "BOTTOM",
+        "LET",
+        "GRAB"
+      ],
+      "asl_glosses_str": "RIGHT BRING_IT CLAY BOTTOM LET GRAB",
+      "num_glosses": 6,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_RIGHT.mp4",
+        "01_BRING_IT.mp4",
+        "02_CLAY.mp4",
+        "03_BOTTOM.mp4",
+        "04_LET.mp4",
+        "05_GRAB.mp4"
+      ]
+    },
+    {
+      "sentence_name": "02WRxAwx-Bo_1-8-rgb_front",
+      "sentence": "Now, I'm going to show you how to make one of my favorite holiday punches.",
+      "asl_glosses": [
+        "ONE",
+        "PUNCH",
+        "MAKE",
+        "AM_GOING_TO",
+        "SHOW_YOU",
+        "FAVORITE",
+        "HOLIDAY",
+        "HOW"
+      ],
+      "asl_glosses_str": "ONE PUNCH MAKE AM_GOING_TO SHOW_YOU FAVORITE HOLIDAY HOW",
+      "num_glosses": 8,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_ONE.mp4",
+        "01_PUNCH.mp4",
+        "02_MAKE.mp4",
+        "03_AM_GOING_TO.mp4",
+        "04_SHOW_YOU.mp4",
+        "05_FAVORITE.mp4",
+        "06_HOLIDAY.mp4",
+        "07_HOW.mp4"
+      ]
+    },
+    {
+      "sentence_name": "04-j8JucIXg_11-8-rgb_front",
+      "sentence": "And if you do have that friend, grab him and they can help you out.",
+      "asl_glosses": [
+        "FRIEND",
+        "GRAB",
+        "HELP_YOU",
+        "OUT"
+      ],
+      "asl_glosses_str": "FRIEND GRAB HELP_YOU OUT",
+      "num_glosses": 4,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_FRIEND.mp4",
+        "01_GRAB.mp4",
+        "02_HELP_YOU.mp4",
+        "03_OUT.mp4"
+      ]
+    },
+    {
+      "sentence_name": "0vHattAvsqk_11-8-rgb_front",
+      "sentence": "This going to get you more familiar with the unicycle like I was saying before.",
+      "asl_glosses": [
+        "UNICYCLE",
+        "GOING",
+        "GET",
+        "SAYING",
+        "FAMILIAR",
+        "LIKE"
+      ],
+      "asl_glosses_str": "UNICYCLE GOING GET SAYING FAMILIAR LIKE",
+      "num_glosses": 6,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_UNICYCLE.mp4",
+        "01_GOING.mp4",
+        "02_GET.mp4",
+        "03_SAYING.mp4",
+        "04_FAMILIAR.mp4",
+        "05_LIKE.mp4"
+      ]
+    },
+    {
+      "sentence_name": "0xsng2YOhMA_16-5-rgb_front",
+      "sentence": "And they're all in shock because they wouldn't quite know what to think of that.",
+      "asl_glosses": [
+        "QUITE",
+        "SHOCK",
+        "KNOW",
+        "THINK",
+        "ALL_IN",
+        "BECAUSE",
+        "NOT",
+        "WHAT"
+      ],
+      "asl_glosses_str": "QUITE SHOCK KNOW THINK ALL_IN BECAUSE NOT WHAT",
+      "num_glosses": 8,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_QUITE.mp4",
+        "01_SHOCK.mp4",
+        "02_KNOW.mp4",
+        "03_THINK.mp4",
+        "04_ALL_IN.mp4",
+        "05_BECAUSE.mp4",
+        "06_NOT.mp4",
+        "07_WHAT.mp4"
+      ]
+    },
+    {
+      "sentence_name": "0zD5Uh7S35A_7-5-rgb_front",
+      "sentence": "What you do not want to do is have something that looks kind of wrong.",
+      "asl_glosses": [
+        "SOMETHING",
+        "WANT",
+        "LOOK",
+        "KIND_OF",
+        "WRONG",
+        "NOT",
+        "WHAT"
+      ],
+      "asl_glosses_str": "SOMETHING WANT LOOK KIND_OF WRONG NOT WHAT",
+      "num_glosses": 7,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_SOMETHING.mp4",
+        "01_WANT.mp4",
+        "02_LOOK.mp4",
+        "03_KIND_OF.mp4",
+        "04_WRONG.mp4",
+        "05_NOT.mp4",
+        "06_WHAT.mp4"
+      ]
+    },
+    {
+      "sentence_name": "0zkdvbrsm-U_4-5-rgb_front",
+      "sentence": "I've got a couple of main springs here to look at, and these are steel.",
+      "asl_glosses": [
+        "COUPLE",
+        "SPRINGS",
+        "GOT",
+        "LOOK_AT",
+        "MAIN",
+        "STEEL-MILD"
+      ],
+      "asl_glosses_str": "COUPLE SPRINGS GOT LOOK_AT MAIN STEEL-MILD",
+      "num_glosses": 6,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_COUPLE.mp4",
+        "01_SPRINGS.mp4",
+        "02_GOT.mp4",
+        "03_LOOK_AT.mp4",
+        "04_MAIN.mp4",
+        "05_STEEL-MILD.mp4"
+      ]
+    },
+    {
+      "sentence_name": "10om04b2LIw_8-8-rgb_front",
+      "sentence": "We'll come in and we'll draw lines going across, just like this in both directions.",
+      "asl_glosses": [
+        "ACROSS",
+        "LINES",
+        "COME",
+        "DRAW",
+        "GOING",
+        "DIRECTION",
+        "LIKE"
+      ],
+      "asl_glosses_str": "ACROSS LINES COME DRAW GOING DIRECTION LIKE",
+      "num_glosses": 7,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_ACROSS.mp4",
+        "01_LINES.mp4",
+        "02_COME.mp4",
+        "03_DRAW.mp4",
+        "04_GOING.mp4",
+        "05_DIRECTION.mp4",
+        "06_LIKE.mp4"
+      ]
+    },
+    {
+      "sentence_name": "19loES0r7_4_20-8-rgb_front",
+      "sentence": "These help you to guide things through, keeps your fingers away from the cutting surfaces.",
+      "asl_glosses": [
+        "THINGS",
+        "GUIDE",
+        "HELP_YOU",
+        "AWAY",
+        "FINGERS",
+        "SURFACE",
+        "KEEP",
+        "CUT"
+      ],
+      "asl_glosses_str": "THINGS GUIDE HELP_YOU AWAY FINGERS SURFACE KEEP CUT",
+      "num_glosses": 8,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_THINGS.mp4",
+        "01_GUIDE.mp4",
+        "02_HELP_YOU.mp4",
+        "03_AWAY.mp4",
+        "04_FINGERS.mp4",
+        "05_SURFACE.mp4",
+        "06_KEEP.mp4",
+        "07_CUT.mp4"
+      ]
+    },
+    {
+      "sentence_name": "1WZGAIBhaPs_0-5-rgb_front",
+      "sentence": "Okay, so the last exercise I'm going to show you is for the lower back.",
+      "asl_glosses": [
+        "LAST",
+        "LOWER",
+        "EXERCISE",
+        "AM_GOING_TO",
+        "SHOW_YOU",
+        "BACK"
+      ],
+      "asl_glosses_str": "LAST LOWER EXERCISE AM_GOING_TO SHOW_YOU BACK",
+      "num_glosses": 6,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_LAST.mp4",
+        "01_LOWER.mp4",
+        "02_EXERCISE.mp4",
+        "03_AM_GOING_TO.mp4",
+        "04_SHOW_YOU.mp4",
+        "05_BACK.mp4"
+      ]
+    },
+    {
+      "sentence_name": "1_gd9m2tKvQ_2-8-rgb_front",
+      "sentence": "Today we're going to talk about how long the string is on your tennis racket.",
+      "asl_glosses": [
+        "TODAY",
+        "RACKET",
+        "STRING",
+        "GOING",
+        "TALK",
+        "TENNIS",
+        "HOW_LONG"
+      ],
+      "asl_glosses_str": "TODAY RACKET STRING GOING TALK TENNIS HOW_LONG",
+      "num_glosses": 7,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_TODAY.mp4",
+        "01_RACKET.mp4",
+        "02_STRING.mp4",
+        "03_GOING.mp4",
+        "04_TALK.mp4",
+        "05_TENNIS.mp4",
+        "06_HOW_LONG.mp4"
+      ]
+    },
+    {
+      "sentence_name": "3LtXtL6PX0Q_16-5-rgb_front",
+      "sentence": "The other thing that you want to look at, and I have two bunches here.",
+      "asl_glosses": [
+        "THING",
+        "WANT",
+        "LOOK_AT",
+        "OTHER",
+        "BUNCH",
+        "TWO"
+      ],
+      "asl_glosses_str": "THING WANT LOOK_AT OTHER BUNCH TWO",
+      "num_glosses": 6,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_THING.mp4",
+        "01_WANT.mp4",
+        "02_LOOK_AT.mp4",
+        "03_OTHER.mp4",
+        "04_BUNCH.mp4",
+        "05_TWO.mp4"
+      ]
+    },
+    {
+      "sentence_name": "3Uu9_GGILmc_24-5-rgb_front",
+      "sentence": "As far as the natural crease goes, you want to keep it very, very subtle.",
+      "asl_glosses": [
+        "CREASE",
+        "FAR",
+        "GO",
+        "NATURAL",
+        "SUBTLE",
+        "WANT",
+        "KEEP"
+      ],
+      "asl_glosses_str": "CREASE FAR GO NATURAL SUBTLE WANT KEEP",
+      "num_glosses": 7,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_CREASE.mp4",
+        "01_FAR.mp4",
+        "02_GO.mp4",
+        "03_NATURAL.mp4",
+        "04_SUBTLE.mp4",
+        "05_WANT.mp4",
+        "06_KEEP.mp4"
+      ]
+    },
+    {
+      "sentence_name": "4-iAIeV2Hsk_5-3-rgb_front",
+      "sentence": "Take one chair away so you would have 15 guest you would want 14 chairs.",
+      "asl_glosses": [
+        "AWAY",
+        "CHAIR",
+        "GUEST",
+        "CHAIR",
+        "TAKE",
+        "WANT",
+        "ONE"
+      ],
+      "asl_glosses_str": "AWAY CHAIR GUEST CHAIR TAKE WANT ONE",
+      "num_glosses": 7,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_AWAY.mp4",
+        "01_CHAIR.mp4",
+        "02_GUEST.mp4",
+        "03_CHAIR.mp4",
+        "04_TAKE.mp4",
+        "05_WANT.mp4",
+        "06_ONE.mp4"
+      ]
+    },
+    {
+      "sentence_name": "5Pm9nRXM-L0_2-8-rgb_front",
+      "sentence": "The topic of today's discussion is teaching you how to train for a rescue dog.",
+      "asl_glosses": [
+        "TODAY",
+        "DISCUSSION",
+        "DOG",
+        "TOPIC",
+        "TEACH",
+        "TRAIN",
+        "RESCUE",
+        "HOW"
+      ],
+      "asl_glosses_str": "TODAY DISCUSSION DOG TOPIC TEACH TRAIN RESCUE HOW",
+      "num_glosses": 8,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_TODAY.mp4",
+        "01_DISCUSSION.mp4",
+        "02_DOG.mp4",
+        "03_TOPIC.mp4",
+        "04_TEACH.mp4",
+        "05_TRAIN.mp4",
+        "06_RESCUE.mp4",
+        "07_HOW.mp4"
+      ]
+    },
+    {
+      "sentence_name": "CKearM4IZws_7-8-rgb_front",
+      "sentence": "This large stretch of very even color is much easier to create using a press.",
+      "asl_glosses": [
+        "MUCH",
+        "COLOR",
+        "PRESS",
+        "STRETCH",
+        "CREATE",
+        "USE",
+        "LARGE",
+        "EVEN",
+        "EASIER"
+      ],
+      "asl_glosses_str": "MUCH COLOR PRESS STRETCH CREATE USE LARGE EVEN EASIER",
+      "num_glosses": 9,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_MUCH.mp4",
+        "01_COLOR.mp4",
+        "02_PRESS.mp4",
+        "03_STRETCH.mp4",
+        "04_CREATE.mp4",
+        "05_USE.mp4",
+        "06_LARGE.mp4",
+        "07_EVEN.mp4",
+        "08_EASIER.mp4"
+      ]
+    },
+    {
+      "sentence_name": "CR-YuYN2oxA_10-5-rgb_front",
+      "sentence": "They will put you in touch with the correct avenues to go become an electrician.",
+      "asl_glosses": [
+        "TOUCH",
+        "AVENUE",
+        "ELECTRICIAN",
+        "PUT",
+        "GO",
+        "BECOME",
+        "CORRECT"
+      ],
+      "asl_glosses_str": "TOUCH AVENUE ELECTRICIAN PUT GO BECOME CORRECT",
+      "num_glosses": 7,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_TOUCH.mp4",
+        "01_AVENUE.mp4",
+        "02_ELECTRICIAN.mp4",
+        "03_PUT.mp4",
+        "04_GO.mp4",
+        "05_BECOME.mp4",
+        "06_CORRECT.mp4"
+      ]
+    },
+    {
+      "sentence_name": "DBDddxX-CJA_20-8-rgb_front",
+      "sentence": "But then again if you over bid then you wind up getting into set situations.",
+      "asl_glosses": [
+        "AGAIN",
+        "SITUATION",
+        "WIND",
+        "GETTING",
+        "OVER",
+        "BID",
+        "SET"
+      ],
+      "asl_glosses_str": "AGAIN SITUATION WIND GETTING OVER BID SET",
+      "num_glosses": 7,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_AGAIN.mp4",
+        "01_SITUATION.mp4",
+        "02_WIND.mp4",
+        "03_GETTING.mp4",
+        "04_OVER.mp4",
+        "05_BID.mp4",
+        "06_SET.mp4"
+      ]
+    },
+    {
+      "sentence_name": "DEFRl-3IycE_3-5-rgb_front",
+      "sentence": "That's going to go really well the nice glowing look that we've given her skin.",
+      "asl_glosses": [
+        "REALLY",
+        "WELL",
+        "SKIN",
+        "GOING",
+        "GO",
+        "GLOW",
+        "GIVEN",
+        "NICE",
+        "LOOK"
+      ],
+      "asl_glosses_str": "REALLY WELL SKIN GOING GO GLOW GIVEN NICE LOOK",
+      "num_glosses": 9,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_REALLY.mp4",
+        "01_WELL.mp4",
+        "02_SKIN.mp4",
+        "03_GOING.mp4",
+        "04_GO.mp4",
+        "05_GLOW.mp4",
+        "06_GIVEN.mp4",
+        "07_NICE.mp4",
+        "08_LOOK.mp4"
+      ]
+    },
+    {
+      "sentence_name": "DI6T6tbk3r0_16-5-rgb_front",
+      "sentence": "Double lines are used when four people are playing; two against two on each side.",
+      "asl_glosses": [
+        "LINES",
+        "PEOPLE",
+        "USE",
+        "PLAYING",
+        "DOUBLE",
+        "FOUR",
+        "WHEN",
+        "TWO",
+        "SIDE",
+        "TWO",
+        "AGAINST"
+      ],
+      "asl_glosses_str": "LINES PEOPLE USE PLAYING DOUBLE FOUR WHEN TWO SIDE TWO AGAINST",
+      "num_glosses": 11,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_LINES.mp4",
+        "01_PEOPLE.mp4",
+        "02_USE.mp4",
+        "03_PLAYING.mp4",
+        "04_DOUBLE.mp4",
+        "05_FOUR.mp4",
+        "06_WHEN.mp4",
+        "07_TWO.mp4",
+        "08_SIDE.mp4",
+        "09_TWO.mp4",
+        "10_AGAINST.mp4"
+      ]
+    },
+    {
+      "sentence_name": "DcFCY1OFhCw_8-3-rgb_front",
+      "sentence": "It is pretty simple in explanation but you should keep in mind some key factors.",
+      "asl_glosses": [
+        "PRETTY",
+        "EXPLANATION",
+        "FACTORS",
+        "KEEP_IN_MIND",
+        "IT_IS",
+        "SIMPLE",
+        "KEY"
+      ],
+      "asl_glosses_str": "PRETTY EXPLANATION FACTORS KEEP_IN_MIND IT_IS SIMPLE KEY",
+      "num_glosses": 7,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_PRETTY.mp4",
+        "01_EXPLANATION.mp4",
+        "02_FACTORS.mp4",
+        "03_KEEP_IN_MIND.mp4",
+        "04_IT_IS.mp4",
+        "05_SIMPLE.mp4",
+        "06_KEY.mp4"
+      ]
+    },
+    {
+      "sentence_name": "F56XdIDaTVE_3-5-rgb_front",
+      "sentence": "You don't throw it at their head, and you don't throw it at their feet.",
+      "asl_glosses": [
+        "HEAD",
+        "THROW",
+        "NOT",
+        "FEET",
+        "THROW",
+        "NOT"
+      ],
+      "asl_glosses_str": "HEAD THROW NOT FEET THROW NOT",
+      "num_glosses": 6,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_HEAD.mp4",
+        "01_THROW.mp4",
+        "02_NOT.mp4",
+        "03_FEET.mp4",
+        "04_THROW.mp4",
+        "05_NOT.mp4"
+      ]
+    },
+    {
+      "sentence_name": "aD7Kmdiuigo_6-5-rgb_front",
+      "sentence": "Even if you're an on-camera reporter you always have to be able to take notes.",
+      "asl_glosses": [
+        "EVEN",
+        "ALWAYS",
+        "REPORTER",
+        "NOTE",
+        "TAKE",
+        "ABLE_TO",
+        "HAVE_TO",
+        "YOU_ARE",
+        "ON"
+      ],
+      "asl_glosses_str": "EVEN ALWAYS REPORTER NOTE TAKE ABLE_TO HAVE_TO YOU_ARE ON",
+      "num_glosses": 9,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_EVEN.mp4",
+        "01_ALWAYS.mp4",
+        "02_REPORTER.mp4",
+        "03_NOTE.mp4",
+        "04_TAKE.mp4",
+        "05_ABLE_TO.mp4",
+        "06_HAVE_TO.mp4",
+        "07_YOU_ARE.mp4",
+        "08_ON.mp4"
+      ]
+    },
+    {
+      "sentence_name": "b4bK9WtPz4A_20-5-rgb_front",
+      "sentence": "Know something about the bird's personalities, about what to expect from that type of bird.",
+      "asl_glosses": [
+        "SOMETHING",
+        "PERSONALITIES",
+        "KNOW",
+        "BIRD",
+        "TYPE",
+        "BIRD",
+        "EXPECT",
+        "WHAT"
+      ],
+      "asl_glosses_str": "SOMETHING PERSONALITIES KNOW BIRD TYPE BIRD EXPECT WHAT",
+      "num_glosses": 8,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_SOMETHING.mp4",
+        "01_PERSONALITIES.mp4",
+        "02_KNOW.mp4",
+        "03_BIRD.mp4",
+        "04_TYPE.mp4",
+        "05_BIRD.mp4",
+        "06_EXPECT.mp4",
+        "07_WHAT.mp4"
+      ]
+    },
+    {
+      "sentence_name": "bCpx9dkhBgc_9-5-rgb_front",
+      "sentence": "So you are going to have to use a few test screws; screw it in.",
+      "asl_glosses": [
+        "SCREW",
+        "GOING",
+        "USE",
+        "HAVE_TO",
+        "YOU_ARE",
+        "A_FEW",
+        "TEST",
+        "SCREW"
+      ],
+      "asl_glosses_str": "SCREW GOING USE HAVE_TO YOU_ARE A_FEW TEST SCREW",
+      "num_glosses": 8,
+      "original_video": "_original.mp4",
+      "word_videos": [
+        "00_SCREW.mp4",
+        "01_GOING.mp4",
+        "02_USE.mp4",
+        "03_HAVE_TO.mp4",
+        "04_YOU_ARE.mp4",
+        "05_A_FEW.mp4",
+        "06_TEST.mp4",
+        "07_SCREW.mp4"
+      ]
+    }
+  ]
+}

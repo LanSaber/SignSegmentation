@@ -1,0 +1,103 @@
+## chatsign canonical SpaMo segmentation config.
+##
+## Used by phase5_segment/scripts/segment_alignment.py to run inference on
+## the 175 base sentences (NOT the aug-expanded pool — segmentation needs
+## one ckpt × 175 alignment, not the 6 300-entry aug data).
+##
+## Path placeholders are populated by
+## `preprocess/04_build_spamo_annotations.py --segment-config-out` (which
+## passes the base-anno + base-feat dirs and the FILTERED phase_2 dir for
+## vid_root). Do NOT hand-edit these paths.
+##
+## Structurally this is `chatsign_concat_aug.yaml` with all three data
+## splits forced to `mode: test` so segment_alignment.py can read any
+## of them via `--mode test/val/train` interchangeably.
+
+model:
+  target: spamo.t5_slt_null_noglobal_order_windownomean_contrastive_padding_single.FlanT5SLT
+  params:
+    lr: 0.0006
+    monitor: val/bleu4
+    model_name: google/flan-t5-xl
+    cache_dir: ./cache/hf
+    inter_hidden: 768
+    input_size: 2048
+    beam_size: 5
+    max_frame_len: 512
+    max_txt_len: 64
+    frame_sample_rate: 1
+    prompt: Translate the given sentence into {}.
+    tuning_type: lora
+    lora_r: 16
+    lora_alpha: 32
+    lora_dropout: 0.1
+    fusion_mode: spatial
+    warm_up_steps: 2205
+    cross_modal_align: true
+    combined_loss: true
+    alpha: 1.0
+    use_in_context: false
+    num_in_context: 0
+    local_align_enabled: true
+    local_align_eps: 0.1
+    local_align_eps_start: 0.1
+    local_align_eps_end: 0.06
+    local_align_eps_decay_epochs: 40
+    local_align_iters: 10
+    null_ratio_target: 0.2
+    beta_local: 2.0
+    beta_tv: 0.1
+    beta_null: 0.1
+    use_attention_pool: true
+    attn_downsample_rate: 4
+    attn_num_heads: 4
+    attn_window_size: 8
+    attn_dropout: 0.1
+    attn_log_stats: true
+    position_contrastive_enabled: true
+    position_contra_temp: 0.1
+    beta_pos_contra: 1.0
+    position_contra_use_proj: true
+    position_contra_proj_hidden: null
+    beta_word_cont: 0.1
+data:
+  target: dataset.datamodule.DataModuleFromConfig
+  params:
+    batch_size: 6
+    num_workers: 4
+    train:
+      target: dataset.how2sign.How2Sign
+      params:
+        anno_root: PLACEHOLDER_anno_root
+        vid_root: PLACEHOLDER_vid_root
+        feat_root: PLACEHOLDER_feat_root
+        mae_feat_root: PLACEHOLDER_feat_root
+        mode: test
+        spatial: true
+        spatiotemporal: false
+        spatial_postfix: _s2wrapping
+        spatiotemporal_postfix: ''
+    validation:
+      target: dataset.how2sign.How2Sign
+      params:
+        anno_root: PLACEHOLDER_anno_root
+        vid_root: PLACEHOLDER_vid_root
+        feat_root: PLACEHOLDER_feat_root
+        mae_feat_root: PLACEHOLDER_feat_root
+        mode: test
+        spatial: true
+        spatiotemporal: false
+        spatial_postfix: _s2wrapping
+        spatiotemporal_postfix: ''
+    test:
+      target: dataset.how2sign.How2Sign
+      params:
+        anno_root: PLACEHOLDER_anno_root
+        vid_root: PLACEHOLDER_vid_root
+        feat_root: PLACEHOLDER_feat_root
+        mae_feat_root: PLACEHOLDER_feat_root
+        mode: test
+        spatial: true
+        spatiotemporal: false
+        spatial_postfix: _s2wrapping
+        spatiotemporal_postfix: ''

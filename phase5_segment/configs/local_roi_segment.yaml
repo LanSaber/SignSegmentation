@@ -1,0 +1,127 @@
+## Local How2Sign ASL-gloss segmentation config for bbox ROI features.
+##
+## ROI rows are mean-pooled per original frame. The migrated checkpoint was
+## trained on full-frame CLS features, so this configuration is suitable for
+## integration/smoke testing; meaningful ROI results require visual-side
+## fine-tuning with configs/local_roi_train.yaml in phase4_seg_train.
+##
+## feat_root is the PARENT feature dir; segment_alignment.py appends the
+## split subdir (train/ , val/ , test/) automatically (val falls back to
+## dev/ then val/). The checkpoint stays the pseudo-gloss-trained single
+## ckpt — only the text fed at alignment changes to ASL gloss.
+model:
+  target: spamo.t5_slt_null_noglobal_order_windownomean_contrastive_padding_single.FlanT5SLT
+  params:
+    lr: 6.0e-4
+    monitor: val/bleu4
+    model_name: google/flan-t5-xl
+    cache_dir: /media/cvpr/haomian/SignSegmentation/assets/hf_cache
+    inter_hidden: 768
+    input_size: 2048
+    beam_size: 5
+    max_frame_len: 512
+    max_txt_len: 64
+    frame_sample_rate: 1
+    prompt: "Translate the given sentence into {}."
+    tuning_type: lora
+    lora_r: 16
+    lora_alpha: 32
+    lora_dropout: 0.1
+    fusion_mode: spatial
+    warm_up_steps: 40000
+    cross_modal_align: true
+    combined_loss: true
+    alpha: 1.0
+    use_in_context: false
+    num_in_context: 0
+    local_align_enabled: true
+    local_align_eps: 0.1
+    local_align_eps_start: 0.1
+    local_align_eps_end: 0.06
+    local_align_eps_decay_epochs: 40
+    local_align_iters: 10
+    null_ratio_target: 0.2
+    beta_local: 2.0
+    beta_tv: 0.1
+    beta_null: 0.1
+    use_attention_pool: true
+    attn_downsample_rate: 4
+    attn_num_heads: 4
+    attn_window_size: 8
+    attn_dropout: 0.1
+    attn_log_stats: true
+    position_contrastive_enabled: true
+    position_contra_temp: 0.1
+    beta_pos_contra: 1.0
+    position_contra_use_proj: true
+    position_contra_proj_hidden: null
+    beta_word_cont: 0.1
+
+lightning:
+  callback:
+    learning_rate_logger:
+      target: pytorch_lightning.callbacks.LearningRateMonitor
+      params:
+        logging_interval: step
+  trainer:
+    accumulate_grad_batches: 2
+    accelerator: gpu
+    devices: 1
+    max_epochs: 500
+    gradient_clip_val: 1.0
+    check_val_every_n_epoch: 2
+    precision: bf16
+
+data:
+  target: dataset.datamodule.DataModuleFromConfig
+  params:
+    batch_size: 1
+    num_workers: 0
+
+    train:
+      target: dataset.how2sign.How2Sign
+      params:
+        anno_root: /media/cvpr/haomian/SignSegmentation/assets/annotations/how2sign_aslgloss_full
+        vid_root: /media/cvpr/zhewen/dataset/how2sign/sentence_level
+        feat_root: /media/cvpr/zhewen/dataset/how2sign/bbox/orig_bboxes_c003_p12_loose/roi
+        mae_feat_root: /media/cvpr/zhewen/dataset/how2sign/bbox/orig_bboxes_c003_p12_loose/roi
+        mode: train
+        spatial: true
+        spatiotemporal: false
+        spatial_postfix: "_s2wrapping_bbox_roi"
+        spatiotemporal_postfix: ""
+        feature_format: roi_npz
+        roi_pooling: mean
+        roi_missing_frame_policy: nearest
+
+    validation:
+      target: dataset.how2sign.How2Sign
+      params:
+        anno_root: /media/cvpr/haomian/SignSegmentation/assets/annotations/how2sign_aslgloss_full
+        vid_root: /media/cvpr/zhewen/dataset/how2sign/sentence_level
+        feat_root: /media/cvpr/zhewen/dataset/how2sign/bbox/orig_bboxes_c003_p12_loose/roi
+        mae_feat_root: /media/cvpr/zhewen/dataset/how2sign/bbox/orig_bboxes_c003_p12_loose/roi
+        mode: val
+        spatial: true
+        spatiotemporal: false
+        spatial_postfix: "_s2wrapping_bbox_roi"
+        spatiotemporal_postfix: ""
+        feature_format: roi_npz
+        roi_pooling: mean
+        roi_missing_frame_policy: nearest
+
+    test:
+      target: dataset.how2sign.How2Sign
+      params:
+        anno_root: /media/cvpr/haomian/SignSegmentation/assets/annotations/how2sign_aslgloss_full
+        vid_root: /media/cvpr/zhewen/dataset/how2sign/sentence_level
+        feat_root: /media/cvpr/zhewen/dataset/how2sign/bbox/orig_bboxes_c003_p12_loose/roi
+        mae_feat_root: /media/cvpr/zhewen/dataset/how2sign/bbox/orig_bboxes_c003_p12_loose/roi
+        mode: test
+        spatial: true
+        spatiotemporal: false
+        spatial_postfix: "_s2wrapping_bbox_roi"
+        spatiotemporal_postfix: ""
+        feature_format: roi_npz
+        roi_pooling: mean
+        roi_missing_frame_policy: nearest

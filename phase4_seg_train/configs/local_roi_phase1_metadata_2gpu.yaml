@@ -1,0 +1,23 @@
+# Exact Phase-1 metadata labels with the last stable distributed batch layout.
+#
+# Effective optimizer batch:
+#   32 samples/GPU * 2 ranks * 2 accumulated microbatches = 128.
+lightning:
+  trainer:
+    accumulate_grad_batches: 2
+    devices: 1
+    num_nodes: 2
+    strategy: ddp
+
+data:
+  params:
+    batch_size: 32
+    train:
+      params:
+        anno_root: /media/cvpr/haomian/SignSegmentation/assets/annotations/how2sign_phase1_metadata
+    validation:
+      params:
+        anno_root: /media/cvpr/haomian/SignSegmentation/assets/annotations/how2sign_phase1_metadata
+    test:
+      params:
+        anno_root: /media/cvpr/haomian/SignSegmentation/assets/annotations/how2sign_phase1_metadata

@@ -1,0 +1,22 @@
+__pycache__/
+.ruff_cache/
+*.py[cod]
+# Local credentials.
+/key
+
+
+# Large migrated assets.
+/assets/annotations/
+/assets/checkpoints/
+/assets/features/
+/assets/hf_cache/
+
+# Generated project state.
+/phase4_seg_train/cache/
+/phase4_seg_train/logs/
+/phase4_seg_train/outputs/
+/phase5_segment/cache/
+/phase5_segment/data/
+/phase5_segment/logs/
+/phase5_segment/outputs/
+/phase5_segment/state/

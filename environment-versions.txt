@@ -1,0 +1,14 @@
+# Informational snapshot of the validated local runtime.
+# Use /media/cvpr/haomian/python_envs/signsegmentation/bin/python.
+python==3.10.19
+torch==2.10.0+cu128
+transformers==4.32.0
+pytorch-lightning==1.9.5
+lightning==1.9.5
+peft==0.7.1
+omegaconf==2.3.0
+einops==0.8.1
+numpy==1.26.4
+pandas==2.3.3
+sentencepiece==0.2.1
+sacrebleu==2.2.0

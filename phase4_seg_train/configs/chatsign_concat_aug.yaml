@@ -1,0 +1,119 @@
+## chatsign canonical SpaMo training config — for the test_real-style
+## concat-augmented data (real word videos + ASL-dictionary videos
+## concatenated in token order to synthesize new sentences).
+##
+## Lifted from the snapshot that produced phase_5_aug36x_new_ep65 in
+## test_real (val BLEU 85.58, 36x preset = 1 base + 10 A-shuffle + 10 B
+## (org concat) + 15 C (asl concat)).
+##
+## Path placeholders below are populated by
+## `preprocess/04_build_spamo_annotations.py` via OmegaConf — pass
+## --feat-dir / --anno-dir to point at either the base or
+## *_aug{36x,21x}_new dirs. Do NOT hand-edit anno_root / feat_root /
+## vid_root.
+##
+## warm_up_steps below is the upstream default; main.py recomputes it at
+## launch using `warmup_ratio * max_epochs * N_train / effective_batch`.
+
+model:
+  target: spamo.t5_slt_null_noglobal_order_windownomean_contrastive_padding_single.FlanT5SLT
+  params:
+    lr: 0.0006
+    monitor: val/bleu4
+    model_name: google/flan-t5-xl
+    cache_dir: ./cache/hf
+    inter_hidden: 768
+    input_size: 2048
+    beam_size: 5
+    max_frame_len: 512
+    max_txt_len: 64
+    frame_sample_rate: 1
+    prompt: Translate the given sentence into {}.
+    tuning_type: lora
+    lora_r: 16
+    lora_alpha: 32
+    lora_dropout: 0.1
+    fusion_mode: spatial
+    warm_up_steps: 2205
+    cross_modal_align: true
+    combined_loss: true
+    alpha: 1.0
+    use_in_context: false
+    num_in_context: 0
+    local_align_enabled: true
+    local_align_eps: 0.1
+    local_align_eps_start: 0.1
+    local_align_eps_end: 0.06
+    local_align_eps_decay_epochs: 40
+    local_align_iters: 10
+    null_ratio_target: 0.2
+    beta_local: 2.0
+    beta_tv: 0.1
+    beta_null: 0.1
+    use_attention_pool: true
+    attn_downsample_rate: 4
+    attn_num_heads: 4
+    attn_window_size: 8
+    attn_dropout: 0.1
+    attn_log_stats: true
+    position_contrastive_enabled: true
+    position_contra_temp: 0.1
+    beta_pos_contra: 1.0
+    position_contra_use_proj: true
+    position_contra_proj_hidden: null
+    beta_word_cont: 0.1
+lightning:
+  callback:
+    learning_rate_logger:
+      target: pytorch_lightning.callbacks.LearningRateMonitor
+      params:
+        logging_interval: step
+  trainer:
+    accumulate_grad_batches: 2
+    accelerator: gpu
+    devices: 1
+    max_epochs: 500
+    gradient_clip_val: 1.0
+    check_val_every_n_epoch: 2
+    precision: bf16
+data:
+  target: dataset.datamodule.DataModuleFromConfig
+  params:
+    batch_size: 6
+    num_workers: 4
+    train:
+      target: dataset.how2sign.How2Sign
+      params:
+        anno_root: PLACEHOLDER_anno_root
+        vid_root: PLACEHOLDER_vid_root
+        feat_root: PLACEHOLDER_feat_root
+        mae_feat_root: PLACEHOLDER_feat_root
+        mode: train
+        spatial: true
+        spatiotemporal: false
+        spatial_postfix: _s2wrapping
+        spatiotemporal_postfix: ''
+    validation:
+      target: dataset.how2sign.How2Sign
+      params:
+        anno_root: PLACEHOLDER_anno_root
+        vid_root: PLACEHOLDER_vid_root
+        feat_root: PLACEHOLDER_feat_root
+        mae_feat_root: PLACEHOLDER_feat_root
+        mode: val
+        spatial: true
+        spatiotemporal: false
+        spatial_postfix: _s2wrapping
+        spatiotemporal_postfix: ''
+    test:
+      target: dataset.how2sign.How2Sign
+      params:
+        anno_root: PLACEHOLDER_anno_root
+        vid_root: PLACEHOLDER_vid_root
+        feat_root: PLACEHOLDER_feat_root
+        mae_feat_root: PLACEHOLDER_feat_root
+        mode: test
+        spatial: true
+        spatiotemporal: false
+        spatial_postfix: _s2wrapping
+        spatiotemporal_postfix: ''

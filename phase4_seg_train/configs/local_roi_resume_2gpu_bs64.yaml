@@ -1,0 +1,15 @@
+# Distributed resume overrides for two one-GPU Slurm nodes.
+#
+# PyTorch Lightning applies data.params.batch_size per distributed rank:
+# 64 samples/GPU * 2 ranks = a global optimizer batch of 128.
+lightning:
+  trainer:
+    accumulate_grad_batches: 1
+    devices: 1
+    num_nodes: 2
+    strategy: ddp
+
+data:
+  params:
+    batch_size: 64
+

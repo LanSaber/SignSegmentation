@@ -1,0 +1,15 @@
+# Distributed resume overrides for two one-GPU Slurm nodes.
+#
+# Effective optimizer batch:
+#   32 samples/GPU * 2 ranks * 2 accumulated microbatches = 128.
+lightning:
+  trainer:
+    accumulate_grad_batches: 2
+    devices: 1
+    num_nodes: 2
+    strategy: ddp
+
+data:
+  params:
+    batch_size: 32
+

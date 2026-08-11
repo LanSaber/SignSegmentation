@@ -1,0 +1,12 @@
+# Overrides applied when resuming the migrated How2Sign ROI training run.
+#
+# A per-device batch of 128 is intentionally requested for the Slurm run.
+# Gradient accumulation is disabled, so the effective optimizer batch is 128.
+lightning:
+  trainer:
+    accumulate_grad_batches: 1
+
+data:
+  params:
+    batch_size: 128
+
